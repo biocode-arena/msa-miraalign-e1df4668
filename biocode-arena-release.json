@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "e1df4668821c8d32662391aba5f5137c2c91714d2caf3fcc6621077564bce708",
+  "bench": "msa",
+  "provenance": {
+    "backend": "opencode",
+    "cli_version": "opencode v2.5.1",
+    "context": "none",
+    "development_id": "20261220T225443635307_msa_opencode_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "99b79bf6046afe461b8d59a0c5f809017eb158437a61954b8ebd3c2b1afcb88d",
+    "mode": "agent",
+    "model": "local/glimmer_1_5",
+    "prompt_sha256": "a81b6368b325e2746a33af1834d06d2cda67da310b7b09f031df6c0a36cbc93b",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "MiraAlign"
+}
